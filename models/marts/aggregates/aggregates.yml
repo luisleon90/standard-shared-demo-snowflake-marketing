@@ -11,3 +11,19 @@
       - name: total_ad_spend
       
   - name: agg_campaign_customer_contacts
+
+exposures:
+  - name: business_pulse
+    type: dashboard
+    maturity: high
+    url: https://public.tableau.com/app/profile/mike.burke2608/viz/BDLDemo/BusinessPulse_1
+    description: 
+      Business Pulse for use by anyone looking to get insights on orders. 
+    
+    depends_on:
+      - ref('agg_campaign_customer_contacts')
+      - ref('cost_per_engaged_user')
+
+    owner:
+      name: Business Operations Team 
+      email: bizops@dbtlabs.com
