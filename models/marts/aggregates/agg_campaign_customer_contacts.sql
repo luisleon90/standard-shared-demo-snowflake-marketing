@@ -14,7 +14,7 @@ with campaign as (
 
 customer as (
 
-    select * from {{ ref('acme_sales','dim_customers',v=1) }}
+    select * from {{ ref('mesh_staging','dim_customers',v=1) }}
 
 ),
 

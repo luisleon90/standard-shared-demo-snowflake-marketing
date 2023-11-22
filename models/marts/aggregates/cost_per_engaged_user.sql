@@ -2,7 +2,7 @@ with engaged_users as (
     select * from {{ ref('int_engaged_users') }}
 ),
 ad_spend_per_adv as (
-    select * from {{ ref('acme_sales','ad_spend_per_adv',v=1) }}
+    select * from {{ ref('mesh_staging','ad_spend_per_adv',v=1) }}
 ),
 
 cost_per_engaged_user as (
