@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: my_first_dbt_model
+    description: My first example model
+    columns:
+      - name: id
+        description: the unique identifier of a row
+        tests:
+          - not_null:
+              config:
+                severity: warn
+      
+  - name: my_second_dbt_model
+    description: My first example model
+    columns:
+      - name: id
+        description: the unique identifier of a row
+        tests:
+          - unique
+      - name: id
+        description: the unique identifier of a row
+        tests:
+          - not_null
