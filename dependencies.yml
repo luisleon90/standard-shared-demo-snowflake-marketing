@@ -1,2 +1,6 @@
 projects:
   - name: acme_sales
+
+packages:
+  - package: dbt-labs/codegen
+    version: 0.12.1
