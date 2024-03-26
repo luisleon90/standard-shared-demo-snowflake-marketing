@@ -20,7 +20,7 @@ customer as (
 
 final as (
     select 
-        campaign.name as campaign_name,
+        -- campaign.name as campaign_name,
         campaign.owner as campaign_owner,
         customer.name as customer_name,
         customer.region as customer_region,
