@@ -1,0 +1,7 @@
+{{
+    config(
+        materialized='table'
+    )
+}}
+
+select * from {{ ref('analytics', 'dim_customers', v=1) }}
